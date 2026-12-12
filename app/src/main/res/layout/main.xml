@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FAFBF7" android:focusableInTouchMode="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="12dp">
+        <ImageView android:layout_width="27dp" android:layout_height="27dp" android:src="@drawable/ic_pin" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:text="@string/app_name" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="15sp" android:autoSizeMaxTextSize="25sp" android:autoSizeStepGranularity="1sp" android:textColor="#132D25" android:textSize="25sp" android:fontFamily="sans-serif-medium"/>
+        <Button android:id="@+id/favorites" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="48dp" android:textAllCaps="false" android:text="@string/favorites" android:textColor="#006951"/>
+        <ImageButton android:id="@+id/info" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_info" android:contentDescription="@string/connection_info"/>
+        <ImageButton android:id="@+id/settings" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_settings" android:contentDescription="@string/settings"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+        <EditText android:id="@+id/query" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:paddingHorizontal="12dp" android:background="@drawable/field" android:inputType="textPostalAddress" android:imeOptions="actionSearch" android:singleLine="true" android:hint="@string/place_hint" android:textSize="16sp"/>
+        <Button android:id="@+id/search" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/search" android:textAllCaps="false" android:textColor="#006951"/>
+    </LinearLayout>
+    <WebView android:id="@+id/map" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingTop="6dp" android:paddingBottom="10dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/pointName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#162D25" android:textSize="18sp" android:fontFamily="sans-serif-medium" android:maxLines="2" android:ellipsize="end"/>
+                <TextView android:id="@+id/pointDetails" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#41584D"/>
+            </LinearLayout>
+            <Button android:id="@+id/star" style="?android:attr/borderlessButtonStyle" android:layout_width="48dp" android:layout_height="48dp" android:text="☆" android:textSize="25sp" android:textColor="#006951"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/driveMode" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="44dp" android:text="@string/plan" android:textAllCaps="false" android:textColor="#006951"/>
+            <Button android:id="@+id/presets" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="44dp" android:text="@string/presets" android:textAllCaps="false" android:textColor="#006951"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/switchRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone">
+            <Button android:id="@+id/switchHere" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="@string/switch_here" android:textAllCaps="false"/>
+            <Button android:id="@+id/cancelSwitch" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/cancel" android:textAllCaps="false"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/repeat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pendulum" android:visibility="gone"/>
+        <Button android:id="@+id/session" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="6dp" android:background="@drawable/action" android:textAllCaps="false" android:textSize="16sp" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+</LinearLayout>

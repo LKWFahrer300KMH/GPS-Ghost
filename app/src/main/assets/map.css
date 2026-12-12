@@ -1,0 +1,7 @@
+html,body,#map { height:100%; margin:0; }
+#map { background:#e4e9e3; font-family:Roboto,sans-serif; }
+.leaflet-control-attribution { font-size:11px; }
+.leaflet-control-attribution a { color:#005b45; }
+.pin { box-sizing:border-box; width:30px; height:30px; border:3px solid white; background:#006951; border-radius:55% 55% 55% 0; transform:rotate(-45deg); box-shadow:0 2px 6px #163c3377; }
+.pin::after { content:''; display:block; margin:7px; width:10px; height:10px; background:white; border-radius:50%; }
+#issue { position:absolute; bottom:22px; left:8px; z-index:999; max-width:76%; padding:6px 9px; color:#433d27; background:#fff8df; border-radius:6px; font:12px Roboto,sans-serif; pointer-events:none; }

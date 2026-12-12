@@ -1,0 +1,32 @@
+plugins { id 'com.android.application' }
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-location:21.3.0'
+}
+
+android {
+    namespace 'de.ortspunkt.app'
+    compileSdk 35
+    buildFeatures { buildConfig true }
+    defaultConfig {
+        applicationId 'io.github.lkwfahrer300kmh.gpsghost'
+        minSdk 26
+        targetSdk 35
+        versionCode 6
+        versionName '1.5'
+    }
+    buildTypes.debug.applicationIdSuffix = '.debug'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// An opt-in bridge for private test installations signed with the original debug key.
+androidComponents {
+    onVariants(selector().withBuildType('debug')) { variant ->
+        if (providers.gradleProperty('legacyTest').isPresent()) {
+            variant.applicationId.set('de.ortspunkt.app')
+        }
+    }
+}

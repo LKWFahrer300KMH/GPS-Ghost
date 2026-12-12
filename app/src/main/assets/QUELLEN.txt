@@ -1,0 +1,28 @@
+Kartenanzeige: Leaflet 1.9.4 (BSD-2-Clause).
+Lizenztext: leaflet/LICENSE. https://leafletjs.com/
+
+Kartendaten: © OpenStreetMap-Mitwirkende, ODbL.
+https://www.openstreetmap.org/copyright
+Straßenrouten: FOSSGIS e.V., OSRM und OpenStreetMap-Mitwirkende.
+https://routing.openstreetmap.de/about.html
+https://www.openstreetmap.org/fixthemap
+
+Kachelserver: https://operations.osmfoundation.org/policies/tiles/
+
+Ortsverzeichnis: GeoNames (https://www.geonames.org/), CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Auszug aus https://download.geonames.org/export/dump/cities15000.zip
+Für GPS Ghost wurden Namen, Ländercodes und Koordinaten ausgewählt,
+Suchnamen normalisiert und Orte nach Einwohnerzahl sortiert.
+
+Offline terrain elevation:
+NOAA / National Geophysical Data Center, ETOPO5 (5-minute global relief).
+https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO5/TOPO/ETOPO5/ETOPO5.txt
+Source: ETOPO5.DOS in the same directory. Raster values over the ocean
+are set to sea level using the Natural Earth 1:50m land polygons (public domain).
+https://www.naturalearthdata.com/about/terms-of-use/
+https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_land.geojson
+EGM96 by the US National Geospatial-Intelligence Agency. The bundled
+geoid samples the OSGeo 15-minute grid at one-degree intervals.
+https://github.com/OSGeo/proj-datumgrid/blob/master/egm96_15.gtx
+https://github.com/OSGeo/PROJ-data/blob/master/us_nga/us_nga_README.txt
